@@ -2,3 +2,5 @@
 .vscode/
 .venv/
 *.zip
+.png
+.csv
